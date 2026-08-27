@@ -16,7 +16,7 @@
   - Verify: `uv run pytest tests/test_mapping.py -q`
   - Files: `src/editionbridge/mapping.py`, `tests/test_mapping.py`
 
-- [ ] Task 4 — Outputs and CLI
+- [x] Task 4 — Outputs and CLI
   - Acceptance: compile writes four deterministic files; validate/compile exits are correct;
     invalid input and existing output preserve clear failure behavior.
   - Verify: `uv run pytest tests/test_render.py tests/test_cli.py -q`

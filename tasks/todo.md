@@ -22,7 +22,7 @@
   - Verify: `uv run pytest tests/test_render.py tests/test_cli.py -q`
   - Files: `src/editionbridge/render.py`, `src/editionbridge/cli.py`, tests
 
-- [ ] Task 5 — Real fixtures
+- [x] Task 5 — Real fixtures
   - Acceptance: success, boundary, and invalid-order examples exercise documented behavior.
   - Verify: run the three documented CLI commands and assert outputs/exits.
   - Files: `examples/*.json`, integration tests

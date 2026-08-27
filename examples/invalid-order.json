@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "work": {
+    "title": "Reordered Reader",
+    "language": "en"
+  },
+  "source_edition": "original",
+  "editions": [
+    {
+      "id": "original",
+      "label": "Original edition",
+      "first_page": 1,
+      "last_page": 100
+    },
+    {
+      "id": "abridged",
+      "label": "Abridged edition",
+      "first_page": 3,
+      "last_page": 110
+    }
+  ],
+  "anchors": [
+    {
+      "id": "part-a",
+      "label": "Part A",
+      "pages": {
+        "original": 20,
+        "abridged": 40
+      }
+    },
+    {
+      "id": "part-b",
+      "label": "Part B",
+      "pages": {
+        "original": 50,
+        "abridged": 39
+      }
+    }
+  ],
+  "assignments": [
+    {
+      "id": "session-1",
+      "label": "Session 1",
+      "start_page": 1,
+      "end_page": 49
+    }
+  ]
+}

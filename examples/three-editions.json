@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "work": {
+    "title": "The Lantern House",
+    "language": "en"
+  },
+  "source_edition": "club-paperback",
+  "editions": [
+    {
+      "id": "club-paperback",
+      "label": "Club paperback",
+      "first_page": 1,
+      "last_page": 240
+    },
+    {
+      "id": "school-hardcover",
+      "label": "School hardcover",
+      "first_page": 7,
+      "last_page": 278
+    },
+    {
+      "id": "large-print",
+      "label": "Large-print edition",
+      "first_page": 15,
+      "last_page": 360
+    }
+  ],
+  "anchors": [
+    {
+      "id": "chapter-1",
+      "label": "Chapter 1",
+      "pages": {
+        "club-paperback": 1,
+        "school-hardcover": 7,
+        "large-print": 15
+      }
+    },
+    {
+      "id": "chapter-2",
+      "label": "Chapter 2",
+      "pages": {
+        "club-paperback": 36,
+        "school-hardcover": 48,
+        "large-print": 62
+      }
+    },
+    {
+      "id": "chapter-3",
+      "label": "Chapter 3",
+      "pages": {
+        "club-paperback": 82,
+        "school-hardcover": 101,
+        "large-print": 132
+      }
+    },
+    {
+      "id": "chapter-4",
+      "label": "Chapter 4",
+      "pages": {
+        "club-paperback": 129,
+        "school-hardcover": 153,
+        "large-print": 205
+      }
+    },
+    {
+      "id": "chapter-5",
+      "label": "Chapter 5",
+      "pages": {
+        "club-paperback": 178,
+        "school-hardcover": 207,
+        "large-print": 270
+      }
+    }
+  ],
+  "assignments": [
+    {
+      "id": "week-1",
+      "label": "Week 1",
+      "start_page": 1,
+      "end_page": 35
+    },
+    {
+      "id": "week-2",
+      "label": "Week 2",
+      "start_page": 36,
+      "end_page": 74
+    },
+    {
+      "id": "week-3",
+      "label": "Week 3",
+      "start_page": 75,
+      "end_page": 128
+    },
+    {
+      "id": "week-4",
+      "label": "Week 4",
+      "start_page": 129,
+      "end_page": 177
+    },
+    {
+      "id": "week-5",
+      "label": "Week 5",
+      "start_page": 178,
+      "end_page": 240
+    }
+  ]
+}

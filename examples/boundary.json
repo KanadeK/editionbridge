@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "work": {
+    "title": "A Very Short Field Guide",
+    "language": "en"
+  },
+  "source_edition": "student",
+  "editions": [
+    {
+      "id": "student",
+      "label": "Student edition",
+      "first_page": 10,
+      "last_page": 19
+    },
+    {
+      "id": "teacher",
+      "label": "Teacher edition",
+      "first_page": 100,
+      "last_page": 105
+    }
+  ],
+  "anchors": [
+    {
+      "id": "topic-a",
+      "label": "Topic A",
+      "pages": {
+        "student": 12,
+        "teacher": 101
+      }
+    },
+    {
+      "id": "topic-b",
+      "label": "Topic B",
+      "pages": {
+        "student": 18,
+        "teacher": 104
+      }
+    }
+  ],
+  "assignments": [
+    {
+      "id": "whole-guide",
+      "label": "Whole guide",
+      "start_page": 10,
+      "end_page": 19
+    },
+    {
+      "id": "single-page",
+      "label": "Single source page",
+      "start_page": 13,
+      "end_page": 13
+    }
+  ]
+}

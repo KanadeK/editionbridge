@@ -10,7 +10,7 @@
   - Verify: `uv run pytest tests/test_model.py -q`
   - Files: `src/editionbridge/model.py`, `tests/test_model.py`
 
-- [ ] Task 3 — Piecewise mapping
+- [x] Task 3 — Piecewise mapping
   - Acceptance: anchor endpoints are exact; interior endpoints use rational interpolation;
     inclusive ranges round outward at content bounds.
   - Verify: `uv run pytest tests/test_mapping.py -q`

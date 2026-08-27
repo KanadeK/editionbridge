@@ -1,11 +1,11 @@
 # EditionBridge v0.1.0 task checklist
 
-- [ ] Task 1 — Scaffold package and RED validation tests
+- [x] Task 1 — Scaffold package and RED validation tests
   - Acceptance: test collection runs and the new validation tests fail for missing behavior.
   - Verify: `uv run pytest tests/test_model.py -q`
   - Files: `pyproject.toml`, `uv.toml`, `src/editionbridge/__init__.py`, `tests/test_model.py`
 
-- [ ] Task 2 — Strict parser and validated model
+- [x] Task 2 — Strict parser and validated model
   - Acceptance: valid input loads; malformed/duplicate/unknown/order errors include repair text.
   - Verify: `uv run pytest tests/test_model.py -q`
   - Files: `src/editionbridge/model.py`, `tests/test_model.py`

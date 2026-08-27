@@ -101,6 +101,11 @@ def _fields(
 def _text(value: object, context: str) -> str:
     if not isinstance(value, str) or not value.strip():
         raise _fail(f"{context} must be a non-empty string.", "Provide a visible text value.")
+    if any(ord(character) < 32 or ord(character) == 127 for character in value):
+        raise _fail(
+            f"{context} contains a control character.",
+            "Remove terminal controls, tabs, and line breaks from text fields.",
+        )
     if value != value.strip():
         raise _fail(f"{context} has leading or trailing whitespace.", "Remove that whitespace.")
     return value

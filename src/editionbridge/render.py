@@ -110,7 +110,8 @@ def _render_csv(crosswalk: Crosswalk) -> str:
 
 
 def _markdown_text(value: str) -> str:
-    return value.replace("\\", "\\\\").replace("|", "\\|").replace("\n", "<br>")
+    escaped = html.escape(value, quote=False).replace("`", "&#96;")
+    return escaped.replace("\\", "\\\\").replace("|", "\\|")
 
 
 def _render_markdown(crosswalk: Crosswalk) -> str:

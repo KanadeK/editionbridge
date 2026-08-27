@@ -3,6 +3,7 @@ from __future__ import annotations
 import csv
 import io
 import json
+from dataclasses import replace
 
 from editionbridge.mapping import map_plan
 from editionbridge.model import Anchor, Assignment, Edition, Plan, Work
@@ -67,6 +68,18 @@ def test_human_outputs_escape_user_text_and_disclose_estimates() -> None:
     artifacts = render_crosswalk(crosswalk())
 
     assert "Week \\| 1" in artifacts["reading-plan.md"]
+    assert "The Lantern &lt;House&gt;" in artifacts["reading-plan.md"]
+    assert "The Lantern <House>" not in artifacts["reading-plan.md"]
     assert "interpolated estimate" in artifacts["reading-plan.md"]
     assert "The Lantern &lt;House&gt;" in artifacts["reading-plan.html"]
     assert "<House>" not in artifacts["reading-plan.html"]
+
+
+def test_csv_neutralizes_spreadsheet_formula_text() -> None:
+    original = crosswalk().plan
+    unsafe_assignment = replace(original.assignments[0], label="=1+1")
+    plan = replace(original, assignments=(unsafe_assignment,))
+
+    rows = list(csv.DictReader(io.StringIO(render_crosswalk(map_plan(plan))["reading-plan.csv"])))
+
+    assert rows[0]["assignment_label"] == "'=1+1"

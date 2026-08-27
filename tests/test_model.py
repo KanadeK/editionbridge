@@ -102,3 +102,11 @@ def test_rejects_assignment_outside_source_content(tmp_path: Path) -> None:
         match=r"Assignment 'week-1' is outside the declared content pages.*Fix:",
     ):
         load_plan(write_json(tmp_path, data))
+
+
+def test_rejects_terminal_control_characters_in_text(tmp_path: Path) -> None:
+    data = valid_data()
+    data["work"]["title"] = "Safe title\u001b[31m"
+
+    with pytest.raises(InputError, match=r"work.title contains a control character.*Fix:"):
+        load_plan(write_json(tmp_path, data))

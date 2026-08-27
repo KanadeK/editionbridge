@@ -249,6 +249,7 @@ def main() -> None:
     environment.setdefault("PYTHONUTF8", "1")
 
     run([uv, "lock", "--check"], environment=environment)
+    run([uv, "audit", "--locked"], environment=environment)
     run([sys.executable, "-m", "ruff", "format", "--check", "."], environment=environment)
     run([sys.executable, "-m", "ruff", "check", "."], environment=environment)
     run([sys.executable, "-m", "mypy", "src"], environment=environment)

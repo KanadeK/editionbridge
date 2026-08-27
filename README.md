@@ -13,9 +13,6 @@ ratio is reliable. A boundary on a shared anchor is reported as exact; a boundar
 between anchors is explicitly reported as an interpolation with the anchors that
 support it. Reordered or contradictory landmarks fail with a repair message.
 
-> Status: v0.1.0 is being implemented from the checked-in specification. Commands
-> below are acceptance targets and will be verified before release.
-
 ## 60-second quick start
 
 ```bash
@@ -67,8 +64,8 @@ IDs; they are estimates, not claims about exact textual equivalence.
 
 ## Installation
 
-The v0.1.0 GitHub Release will contain a universal wheel and source archive. After
-publication, install the wheel directly:
+The v0.1.0 GitHub Release contains a universal wheel and source archive. Install the
+wheel directly:
 
 ```bash
 uv tool install https://github.com/KanadeK/editionbridge/releases/download/v0.1.0/editionbridge-0.1.0-py3-none-any.whl
@@ -130,7 +127,8 @@ uv run python scripts/check.py
 ```
 
 The same command is the GitHub Actions gate. See [the specification](docs/spec.md),
-[research record](docs/research.md), and [implementation plan](tasks/plan.md).
+[research record](docs/research.md), [implementation plan](tasks/plan.md), and
+[changelog](CHANGELOG.md).
 
 ## License
 

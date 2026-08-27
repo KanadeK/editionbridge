@@ -16,33 +16,33 @@ deterministic crosswalk artifacts with transparent exact/interpolated evidence.
 
 ## Phase 1: validated model
 
-- [ ] Task 1: Package/tooling scaffold and strict input tests.
-- [ ] Task 2: Implement JSON parsing, model validation, and actionable failures.
+- [x] Task 1: Package/tooling scaffold and strict input tests.
+- [x] Task 2: Implement JSON parsing, model validation, and actionable failures.
 
 ### Checkpoint
 
-- [ ] Focused validation tests pass; project formats, lints, and type-checks.
+- [x] Focused validation tests pass; project formats, lints, and type-checks.
 
 ## Phase 2: mapping and artifacts
 
-- [ ] Task 3: Add failing exact/interpolated/boundary mapping tests, then implement mapping.
-- [ ] Task 4: Add failing renderer/CLI tests, then implement four outputs and exit contracts.
-- [ ] Task 5: Add success, boundary, and invalid fixtures plus 60-second example.
+- [x] Task 3: Add failing exact/interpolated/boundary mapping tests, then implement mapping.
+- [x] Task 4: Add failing renderer/CLI tests, then implement four outputs and exit contracts.
+- [x] Task 5: Add success, boundary, and invalid fixtures plus 60-second example.
 
 ### Checkpoint
 
-- [ ] Real example compiles end to end; invalid example creates no output.
+- [x] Real example compiles end to end; invalid example creates no output.
 
 ## Phase 3: release gate and documentation
 
-- [ ] Task 6: Implement `scripts/check.py`, package metadata, and locked dependencies.
-- [ ] Task 7: Add GitHub Actions using the same gate; finalize README and changelog.
-- [ ] Task 8: Review final diff across correctness, simplicity, architecture, security,
+- [x] Task 6: Implement `scripts/check.py`, package metadata, and locked dependencies.
+- [x] Task 7: Add GitHub Actions using the same gate; finalize README and changelog.
+- [x] Task 8: Review final diff across correctness, simplicity, architecture, security,
   performance, and documentation; repair findings and rerun the gate.
 
 ### Checkpoint
 
-- [ ] Full local gate passes, including clean wheel install and installed CLI example.
+- [x] Full local gate passes, including clean wheel install and installed CLI example.
 
 ## Phase 4: remote closure
 

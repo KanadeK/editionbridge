@@ -56,6 +56,16 @@ Each converted range says whether both boundaries are `exact` or whether at leas
 one boundary is `interpolated`. Interpolated results include the surrounding anchor
 IDs; they are estimates, not claims about exact textual equivalence.
 
+For the committed three-edition example, the first two assignments become:
+
+| Assignment | Club paperback | School hardcover | Large-print edition |
+| --- | --- | --- | --- |
+| Week 1 | 1-35 (`exact`) | 7-47 (`exact`) | 15-61 (`exact`) |
+| Week 2 | 36-74 (`exact`) | 48-92 (`interpolated`) | 62-121 (`interpolated`) |
+
+The generated JSON also records the exact rational boundary values and supporting
+anchor IDs; Markdown, CSV, and HTML carry the same rounded page ranges.
+
 ## Who this is for
 
 - instructors allowing older or cheaper editions of a textbook;

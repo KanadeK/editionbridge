@@ -27,17 +27,17 @@
   - Verify: run the three documented CLI commands and assert outputs/exits.
   - Files: `examples/*.json`, integration tests
 
-- [ ] Task 6 — Single release gate
+- [x] Task 6 — Single release gate
   - Acceptance: format/lint/types/tests/build/clean install/installed CLI all pass.
   - Verify: `uv run python scripts/check.py`
   - Files: `scripts/check.py`, `pyproject.toml`, `uv.lock`
 
-- [ ] Task 7 — CI and release docs
+- [x] Task 7 — CI and release docs
   - Acceptance: GitHub Actions invokes the same gate; README commands and changelog match v0.1.0.
   - Verify: local gate plus workflow syntax/package content checks.
   - Files: `.github/workflows/ci.yml`, `README.md`, `CHANGELOG.md`
 
-- [ ] Task 8 — Final review
+- [x] Task 8 — Final review
   - Acceptance: no unresolved correctness/security/architecture findings; final gate passes.
   - Verify: staged diff review and `uv run python scripts/check.py` after fixes.
 

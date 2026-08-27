@@ -253,22 +253,25 @@ def main() -> None:
     run([sys.executable, "-m", "ruff", "format", "--check", "."], environment=environment)
     run([sys.executable, "-m", "ruff", "check", "."], environment=environment)
     run([sys.executable, "-m", "mypy", "src"], environment=environment)
-    run(
-        [
-            sys.executable,
-            "-m",
-            "pytest",
-            "-q",
-            "--cov=editionbridge",
-            "--cov-branch",
-            "--cov-report=term-missing",
-        ],
-        environment=environment,
-    )
-    check_markdown_links()
-
-    with tempfile.TemporaryDirectory(prefix="editionbridge-check-") as temporary_name:
+    with tempfile.TemporaryDirectory(prefix=".editionbridge-check-", dir=ROOT) as temporary_name:
         temporary = Path(temporary_name)
+        run(
+            [
+                sys.executable,
+                "-m",
+                "pytest",
+                "-q",
+                "-p",
+                "no:cacheprovider",
+                "--cov=editionbridge",
+                "--cov-branch",
+                "--cov-report=term-missing",
+                "--basetemp",
+                temporary / "pytest",
+            ],
+            environment=environment,
+        )
+        check_markdown_links()
         check_examples(Path(sys.executable), temporary, environment)
         run(
             [
